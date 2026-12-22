@@ -3,14 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NeekBer — Portfolio</title>
+<meta name="description" content="NeekBer — full-stack web development, Web3 and crypto integration.">
+<title>NeekBer — Full-Stack & Web3 Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./index.css">
 </head>
 <body>
 
-<canvas id="cycanvas"></canvas>
+
 
 <nav>
   <a class="nav-logo" id="nav-logo" href="#">NeekBer</a>
@@ -21,11 +22,8 @@
     <a class="nav-link" href="#" id="n-work">Experience</a>
     <a class="nav-link" href="#" id="n-connect">Connect</a>
   </div>
-  <div class="switcher">
-    <button class="sw-btn active" id="btn-dev" onclick="setMode('dev')">Dev</button>
-    <button class="sw-btn" id="btn-cy" onclick="setMode('cy')">Cyber</button>
-  </div>
-  <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+
+  <button class="hamburger" id="ham" aria-label="Menu" aria-expanded="false" aria-controls="mobNav"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="mob-nav" id="mobNav">
@@ -39,129 +37,70 @@
 <div class="wrap">
 
 <!-- DEV HERO -->
-<div id="dev-hero" class="dev-only">
+<div id="dev-hero" >
   <div>
     <div class="dv-hero-kicker">Available for freelance &amp; full-time</div>
-    <h1 class="dv-hero-h1">Full-Stack<br><span class="fade">Next.js</span><br>Developer.</h1>
-    <p class="dv-hero-p">Building fast, type-safe web applications with the Next.js ecosystem. From schema design to production deployment — I ship things that work.</p>
+    <h1 class="dv-hero-h1">Full-Stack<br><span class="fade">Web3</span><br>Developer.</h1>
+    <p class="dv-hero-p">Building modern web applications and integrating crypto payments, wallets and smart contracts with Next.js, Viem and Solidity.</p>
     <div class="dv-btns">
       <a href="#dev-projects" class="dv-btn dv-btn-primary">View Projects →</a>
       <a href="#dev-connect" class="dv-btn dv-btn-ghost">Get In Touch</a>
     </div>
   </div>
 </div>
-<hr class="sep dev-only">
+<hr class="sep">
 
 <!-- DEV ABOUT -->
-<section class="section dev-only" id="dev-about">
+<section class="section" id="dev-about">
   <p class="s-tag">About</p>
   <h2 class="s-title">Who I Am</h2>
   <div class="dv-about-wrap">
     <div>
-      <p class="dv-about-p">I'm <strong>NeekBer</strong> — a full-stack developer specializing in the Next.js ecosystem. I care deeply about developer experience, performance, and shipping things that actually work in production.</p>
-      <p class="dv-about-p">My background spans SaaS dashboards, developer tooling, and content platforms. I'm comfortable across the full stack — database schema design, API architecture, and pixel-perfect frontends.</p>
-      <p class="dv-about-p">Particularly drawn to <strong>React Server Components</strong>, edge computing, and the evolving patterns in the App Router ecosystem.</p>
+      <p class="dv-about-p">I'm <strong>NeekBer</strong> — a full-stack web developer focused on modern web applications and blockchain integration.</p>
+<p class="dv-about-p">I work across frontend interfaces, backend APIs, databases and EVM integrations, connecting traditional web applications with on-chain functionality.</p>
+<p class="dv-about-p">My focus includes <strong>Next.js, Viem, Solidity and Base</strong>, wallet connections, USDC payments and smart contract interactions.</p>
     </div>
     <div class="dv-meta-list" id="dv-meta-list"></div>
   </div>
 </section>
-<hr class="sep dev-only">
+<hr class="sep">
 
 <!-- DEV STACK -->
-<section class="section dev-only" id="dev-stack">
+<section class="section" id="dev-stack">
   <p class="s-tag">Stack</p>
   <h2 class="s-title">I Work With</h2>
-  <p class="s-sub">The tools I reach for on every project. Built around the Next.js ecosystem.</p>
+  <p class="s-sub">The tools I reach for on every project. From web applications to on-chain integrations.</p>
   <div class="dv-stack-grid" id="dv-stack-grid"></div>
 </section>
-<hr class="sep dev-only">
+<hr class="sep">
 
 <!-- DEV PROJECTS -->
-<section class="section dev-only" id="dev-projects">
+<section class="section" id="dev-projects">
   <p class="s-tag">Projects</p>
   <h2 class="s-title">Things I've Built</h2>
-  <p class="s-sub">Projects will appear here as they ship. Demo cards shown below.</p>
+  <p class="s-sub">Explore my websites and development concepts across full-stack and Web3.</p>
   <div class="dv-proj-grid" id="dv-proj-grid"></div>
 </section>
-<hr class="sep dev-only">
+<hr class="sep">
 
 <!-- DEV TIMELINE -->
-<section class="section dev-only" id="dev-work">
+<section class="section" id="dev-work">
   <p class="s-tag">Experience</p>
-  <h2 class="s-title">Work History</h2>
-  <p class="s-sub">No formal roles yet — demo timeline. Open to full-time and contract work.</p>
+  <h2 class="s-title">Development Focus</h2>
+  <p class="s-sub">Areas of development and integration. Open to full-time and contract work.</p>
   <div class="dv-tl" id="dv-tl"></div>
 </section>
-<hr class="sep dev-only">
+<hr class="sep">
 
 <!-- DEV CONNECT -->
-<section class="section dev-only" id="dev-connect">
+<section class="section" id="dev-connect">
   <p class="s-tag">Contact</p>
   <h2 class="s-title">Let's Work Together</h2>
   <p class="s-sub">Open to full-time roles, freelance contracts, and interesting open-source work.</p>
   <div class="dv-conn-grid" id="dv-conn-grid"></div>
 </section>
 
-<!-- CYBER HERO -->
-<div id="cy-hero" class="cy-only">
-  <div class="cy-hero-wrap">
-    <div>
-      <p class="cy-eyebrow">[ SYSTEM ONLINE ] — NEEKBER.SEC</p>
-      <h1 class="cy-h1">Cyber<br><span class="cy-hl">Security</span><br>Expert.</h1>
-      <p class="cy-role">Penetration Tester &amp; Threat Analyst</p>
-      <p class="cy-desc">Specialized in offensive security, threat modeling, and incident response. Protecting organizations from emerging threats with precision and depth.</p>
-      <div class="cy-btns">
-        <a href="#cy-projects" class="cy-btn cy-btn-p">View Work →</a>
-        <a href="#cy-connect" class="cy-btn cy-btn-g">Get In Touch</a>
-      </div>
-    </div>
-    <div class="cy-skill-grid" id="cy-skill-grid"></div>
-  </div>
-</div>
-<hr class="sep cy-only">
-
-<!-- CYBER ABOUT -->
-<section class="section cy-only" id="cy-about">
-  <p class="s-tag">// 01. about</p>
-  <h2 class="s-title">Who I <span style="color:var(--cy-green);">Am</span></h2>
-  <div class="cy-about-wrap">
-    <div>
-      <p class="cy-about-p">I'm <strong>NeekBer</strong> — a cybersecurity professional focused on offensive security research, bug bounty hunting, and building defensive systems that hold up under real-world attack conditions.</p>
-      <p class="cy-about-p">With hands-on experience across penetration testing, CTF competitions, and responsible disclosure programs, I bring both the attacker's mindset and the defender's discipline to every engagement.</p>
-      <p class="cy-about-p">Outside of paid engagements, I write technical breakdowns on <strong>Medium</strong>, contribute on <strong>TryHackMe</strong>, and chase vulnerabilities on <strong>HackerOne</strong> &amp; <strong>Bugcrowd</strong>.</p>
-    </div>
-    <div class="cy-stats" id="cy-stats"></div>
-  </div>
-</section>
-<hr class="sep cy-only">
-
-<!-- CYBER PROJECTS -->
-<section class="section cy-only" id="cy-projects">
-  <p class="s-tag">// 02. projects</p>
-  <h2 class="s-title">Security <span style="color:var(--cy-green);">Work</span></h2>
-  <p class="s-sub">Tools, research, and writeups from real engagements and CTF challenges.</p>
-  <div class="cy-proj-grid" id="cy-proj-grid"></div>
-</section>
-<hr class="sep cy-only">
-
-<!-- CYBER TIMELINE -->
-<section class="section cy-only" id="cy-work">
-  <p class="s-tag">// 03. experience</p>
-  <h2 class="s-title">Work <span style="color:var(--cy-green);">History</span></h2>
-  <p class="s-sub">Professional engagements, freelance work, and bounty programs.</p>
-  <div class="cy-tl" id="cy-tl"></div>
-</section>
-<hr class="sep cy-only">
-
-<!-- CYBER CONNECT -->
-<section class="section cy-only" id="cy-connect">
-  <p class="s-tag">// 04. connect</p>
-  <h2 class="s-title">Let's <span style="color:var(--cy-green);">Talk</span></h2>
-  <p class="s-sub">Find me across the platforms below. Open to collaborations, bounty programs, and consulting engagements.</p>
-  <div class="cy-soc-grid" id="cy-soc-grid"></div>
-</section>
-
-<footer id="footer-txt">NeekBer &middot; Full-Stack Next.js Developer &middot; Open to work</footer>
+<footer id="footer-txt">NeekBer &middot; Full-Stack &amp; Web3 Developer &middot; Open to work</footer>
 </div>
 
 <script src="./index.js"></script>
